@@ -71,11 +71,20 @@ const About = () => {
         <h2 className={styles.sectionHeadText}>Overview.</h2>
       </div>
 
-      <p ref={paragraphRef} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-        I'm a skilled software developer with experience in  JavaScript, and expertise in frameworks 
-        like React, Node.js, and Three.js. I'm a quick learner and collaborate closely with clients to create efficient, 
-        scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life!
-      </p>
+       <p
+  ref={paragraphRef}
+  className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
+>
+  Hi, I'm <span className="text-white font-bold">Sameer Chauhan</span>, a dedicated web developer passionate about 
+  creating responsive and dynamic applications. I specialize in 
+  <span className="text-white font-semibold"> HTML, CSS, React, Node.js, and MongoDB</span> 
+  to build modern, scalable, and user-friendly solutions. 
+  Along with web development, I actively practice <span className="text-white font-semibold">Data Structures and Algorithms (DSA)</span>, 
+  which strengthens my problem-solving skills and helps me write efficient, optimized code. 
+  I enjoy solving real-world problems through clean code and intuitive design, 
+  and I’m always eager to learn and explore new technologies to improve my craft.
+</p>
+
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
         {services.map((service, index) => (
